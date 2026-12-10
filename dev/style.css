@@ -59,6 +59,8 @@ html, body {
 }
 body { background: var(--bg-canvas); min-height: 100dvh; position: relative; overflow: hidden; }
 
+.ios-status-fill { position: fixed; top: 0; left: 0; right: 0; height: 11px; z-index: 1; background-color: var(--bg-surface); pointer-events: none; }   /* 状态栏填色条（index.template.html 里的说明）：浮在 .shell 上面（垫在后面 iOS 不认），在菜单（70 / 80）之下；颜色 = 卡片的，和顶栏连成一片 */
+
 /* shell = 抬起的卡片：surface vs canvas 拉开层级，纯平 */
 .shell {
   position: relative; height: 100dvh; max-width: 720px; margin: 0 auto;

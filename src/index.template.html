@@ -14,6 +14,8 @@
 </head>
 <body>
 <!--ICONS_SPRITE-->
+<!-- 状态栏填色条：iOS 26/27 主屏 app 在顶部正中往下 4px 找铺满宽度、底色不透明的 fixed 元素，拿它的颜色填状态栏，找不到就加模糊带。.shell 最宽 720px，横屏时不够宽，所以放这一条。见家族根 ai-docs/20261210-ios-standalone-top-blur-bottom-gap-survey.md -->
+<div class="ios-status-fill" aria-hidden="true"></div>
 
 <div class="shell">
   <header class="top-bar">
